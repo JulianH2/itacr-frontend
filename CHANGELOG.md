@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.8.1](https://github.com/JulianH2/itacr-frontend/compare/v0.8.0...v0.8.1) (2026-12-01)
+
+
+### Changed
+
+* **core:** replace two slow regular expressions with split (ITACR-76) ([6f415b1](https://github.com/JulianH2/itacr-frontend/commit/6f415b1cef5d26240ba55d8cf6ecbaaebc73747d))
+* **core:** replace two slow regular expressions with split (ITACR-76) ([4e15361](https://github.com/JulianH2/itacr-frontend/commit/4e15361e3c4800adedb0f6378abd573d9e69b7c8))
+
 ## [0.8.0](https://github.com/JulianH2/itacr-frontend/compare/v0.7.1...v0.8.0) (2026-11-26)
 
 
